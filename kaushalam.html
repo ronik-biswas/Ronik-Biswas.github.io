@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaushalam State Expo – 2026 | Ronik Biswas</title>
+<meta name="description" content="Kaushalam State Expo 2026, SCERT Uttarakhand.">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html#home">RONIK<span>.</span></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">Menu</button><nav class="links"><a href="index.html#about">About</a><a href="index.html#events">Exhibitions</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="page"><div class="wrap">
+<a class="back" href="index.html#events">← Back to all events</a>
+<div class="kicker">2026 · Uttarakhand</div>
+<h1>Kaushalam State Expo – 2026</h1>
+<p class="lead">Event experience associated with SCERT Uttarakhand. Photographs and specific highlights will be added.</p>
+<div class="meta"><span class="tag">Kaushalam State Expo</span><span class="tag">SCERT Uttarakhand</span></div>
+<h2>Photos</h2>
+<div class="pics">
+<figure><img data-n="ulf1" alt="Kaushalam State Expo 1"></figure>
+<figure><img data-n="ulf2" alt="Kaushalam State Expo 2"></figure>
+<figure><img data-n="ulf3" alt="Kaushalam State Expo 3"></figure>
+<figure><img data-n="ulf4" alt="Kaushalam State Expo 4"></figure>
+<figure><img data-n="ulf5" alt="Kaushalam State Expo 5"></figure>
+<figure><img data-n="ulf6" alt="Kaushalam State Expo 6"></figure>
+</div>
+<div class="pagenav"><a href="plaksha.html">← Previous event</a><a href="rbvp.html">Next event →</a></div>
+</div></main>
+<footer><div class="wrap foot"><span>© Ronik Biswas</span><a href="index.html#home">Home ↑</a></div></footer>
+<script>
+const EX=['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
+document.querySelectorAll('img[data-n]').forEach(img=>{const n=img.dataset.n;let i=0;img.onerror=()=>{if(++i<EX.length)img.src='images/'+n+'.'+EX[i];else img.closest('figure').remove()};img.src='images/'+n+'.'+EX[0]});
+document.querySelectorAll('video').forEach(v=>{const s=v.querySelector('source:last-child');if(s)s.addEventListener('error',()=>v.closest('figure').remove())});
+</script>
+</body>
+</html>

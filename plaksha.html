@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plaksha University · YTS+ | Ronik Biswas</title>
+<meta name="description" content="Plaksha University YTS+ Robotics in Action 2026.">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html#home">RONIK<span>.</span></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">Menu</button><nav class="links"><a href="index.html#about">About</a><a href="index.html#events">Exhibitions</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="page"><div class="wrap">
+<a class="back" href="index.html#events">← Back to all events</a>
+<div class="kicker">2026 · Scholarship programme</div>
+<h1>Plaksha University · YTS+</h1>
+<p class="lead">Robotics in Action programme, Team 7, with a full scholarship. Udayam Learning Foundation supported the application and interview process.</p>
+<div class="meta"><span class="tag">Plaksha experience</span><span class="tag">Robotics in Action</span><span class="tag">Team 7</span></div>
+<h2>Photos</h2>
+<div class="pics">
+<figure><img data-n="plu1" alt="Plaksha University YTS+ 1"></figure>
+<figure><img data-n="plu2" alt="Plaksha University YTS+ 2"></figure>
+<figure><img data-n="plu3" alt="Plaksha University YTS+ 3"></figure>
+<figure><img data-n="plu4" alt="Plaksha University YTS+ 4"></figure>
+<figure><img data-n="plu5" alt="Plaksha University YTS+ 5"></figure>
+<figure><img data-n="plu6" alt="Plaksha University YTS+ 6"></figure>
+<figure><img data-n="plu7" alt="Plaksha University YTS+ 7"></figure>
+<figure><img data-n="plu8" alt="Plaksha University YTS+ 8"></figure>
+<figure><img data-n="plu9" alt="Plaksha University YTS+ 9"></figure>
+<figure><img data-n="plu10" alt="Plaksha University YTS+ 10"></figure>
+<figure><img data-n="plu11" alt="Plaksha University YTS+ 11"></figure>
+<figure><img data-n="plu12" alt="Plaksha University YTS+ 12"></figure>
+</div>
+<div class="pagenav"><a href="rbvp.html">← Previous event</a><a href="kaushalam.html">Next event →</a></div>
+</div></main>
+<footer><div class="wrap foot"><span>© Ronik Biswas</span><a href="index.html#home">Home ↑</a></div></footer>
+<script>
+const EX=['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
+document.querySelectorAll('img[data-n]').forEach(img=>{const n=img.dataset.n;let i=0;img.onerror=()=>{if(++i<EX.length)img.src='images/'+n+'.'+EX[i];else img.closest('figure').remove()};img.src='images/'+n+'.'+EX[0]});
+document.querySelectorAll('video').forEach(v=>{const s=v.querySelector('source:last-child');if(s)s.addEventListener('error',()=>v.closest('figure').remove())});
+</script>
+</body>
+</html>

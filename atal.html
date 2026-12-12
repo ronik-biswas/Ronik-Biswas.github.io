@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atal Tinkering Lab | Ronik Biswas</title>
+<meta name="description" content="Atal Tinkering Lab work by Ronik Biswas.">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html#home">RONIK<span>.</span></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">Menu</button><nav class="links"><a href="index.html#about">About</a><a href="index.html#events">Exhibitions</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="page"><div class="wrap">
+<a class="back" href="index.html#atal">← Back to home</a>
+<div class="kicker">Hands-on learning</div>
+<h1>Atal Tinkering Lab</h1>
+<p class="lead">Lab work, tools, experiments and learning moments.</p>
+<div class="meta"><span class="tag">Lab work</span></div>
+<h2>Photos</h2>
+<div class="pics">
+<figure><img data-n="lab1" alt="Lab work 1"></figure>
+<figure><img data-n="lab2" alt="Lab work 2"></figure>
+<figure><img data-n="lab3" alt="Lab work 3"></figure>
+<figure><img data-n="lab4" alt="Lab work 4"></figure>
+<figure><img data-n="lab5" alt="Lab work 5"></figure>
+<figure><img data-n="lab6" alt="Lab work 6"></figure>
+<figure><img data-n="lab7" alt="Lab work 7"></figure>
+<figure><img data-n="lab8" alt="Lab work 8"></figure>
+<figure><img data-n="lab9" alt="Lab work 9"></figure>
+<figure><img data-n="lab10" alt="Lab work 10"></figure>
+</div>
+<h2>Videos</h2>
+<div class="pics">
+<figure><video controls preload="metadata" playsinline><source src="images/vid1.mp4" type="video/mp4"><source src="images/vid1.mov" type="video/quicktime"><source src="images/vid1.webm" type="video/webm"></video></figure>
+<figure><video controls preload="metadata" playsinline><source src="images/vid2.mp4" type="video/mp4"><source src="images/vid2.mov" type="video/quicktime"><source src="images/vid2.webm" type="video/webm"></video></figure>
+<figure><video controls preload="metadata" playsinline><source src="images/vid3.mp4" type="video/mp4"><source src="images/vid3.mov" type="video/quicktime"><source src="images/vid3.webm" type="video/webm"></video></figure>
+<figure><video controls preload="metadata" playsinline><source src="images/vid4.mp4" type="video/mp4"><source src="images/vid4.mov" type="video/quicktime"><source src="images/vid4.webm" type="video/webm"></video></figure>
+<figure><video controls preload="metadata" playsinline><source src="images/vid5.mp4" type="video/mp4"><source src="images/vid5.mov" type="video/quicktime"><source src="images/vid5.webm" type="video/webm"></video></figure>
+<figure><video controls preload="metadata" playsinline><source src="images/vid6.mp4" type="video/mp4"><source src="images/vid6.mov" type="video/quicktime"><source src="images/vid6.webm" type="video/webm"></video></figure>
+</div>
+</div></main>
+<footer><div class="wrap foot"><span>© Ronik Biswas</span><a href="index.html#home">Home ↑</a></div></footer>
+<script>
+const EX=['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
+document.querySelectorAll('img[data-n]').forEach(img=>{const n=img.dataset.n;let i=0;img.onerror=()=>{if(++i<EX.length)img.src='images/'+n+'.'+EX[i];else img.closest('figure').remove()};img.src='images/'+n+'.'+EX[0]});
+document.querySelectorAll('video').forEach(v=>{const s=v.querySelector('source:last-child');if(s)s.addEventListener('error',()=>v.closest('figure').remove())});
+</script>
+</body>
+</html>
